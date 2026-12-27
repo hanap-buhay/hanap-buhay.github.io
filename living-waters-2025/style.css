@@ -241,6 +241,12 @@ body {
     font-style: italic;
 }
 
+.church-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
 .church-website {
     font-size: 15px;
     color: #4A90E2;
